@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SIPESWA — Poin Pelanggaran Siswa</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="style.css">
 <style>
 .login-page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(135deg,#e0e7ff,#f0f9ff)}
 .login-shell{width:min(960px,100%);display:grid;grid-template-columns:1fr 1fr;background:var(--bg-surface);border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg)}
@@ -29,4 +29,4 @@
 <section id="page-riwayat" class="page"><div class="page-heading"><div><h1>Riwayat Pelanggaran</h1><p class="muted">Daftar seluruh kejadian yang tercatat.</p></div><button class="btn btn-secondary" id="exportCsv">Ekspor CSV</button></div><div class="panel"><div class="toolbar"><input id="cariRiwayat" class="form-control" placeholder="Cari nama / pelanggaran / kelas"></div><div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>NIS</th><th>Nama</th><th>Kelas</th><th>Pelanggaran</th><th>Poin</th><th>Keterangan</th><th>Aksi</th></tr></thead><tbody id="riwayatRows"></tbody></table></div></div></section>
 <section id="page-rekap" class="page"><div class="page-heading"><div><h1>Rekap Poin Siswa</h1><p class="muted">Akumulasi poin berdasarkan seluruh catatan pelanggaran.</p></div><button class="btn btn-secondary" id="exportRekap">Ekspor Rekap CSV</button></div><div class="panel"><div class="toolbar"><input id="cariRekap" class="form-control" placeholder="Cari nama / kelas"></div><div class="table-wrap"><table><thead><tr><th>NIS</th><th>Nama</th><th>Kelas</th><th>Jumlah Kasus</th><th>Total Poin</th><th>Status</th></tr></thead><tbody id="rekapRows"></tbody></table></div></div></section>
 </div></main></div>
-<script src="assets/app.js"></script></body></html>
+<script src="app.js"></script>
